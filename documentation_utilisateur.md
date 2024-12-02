@@ -8,8 +8,7 @@ mots abrégeables.
 Ce complément installe un nouvel onglet « Braille » dans le ruban de
 Microsoft Office Word.
 
-<img src="media/image1.png" style="width:6.61695in;height:0.94347in"
-alt="Une image contenant texte, Police, ligne, nombre Description générée automatiquement" />
+![Image1](https://github.com/user-attachments/assets/e336d79c-565c-4783-bf90-f5934489f173)
 
 Cet onglet est composé de différents groupes de boutons :
 
@@ -133,14 +132,13 @@ Pour commencer la préparation d’un fichier pour le braille :
 1)  Ouvrez le document à préparer avec Word, puis sélectionner l’onglet
     « **Braille** » dans le ruban de Word.
 
-> <img src="media/image2.png" style="width:1.51063in;height:0.78136in"
-> alt="Une image contenant texte, Police, capture d’écran, blanc Description générée automatiquement" />
+> ![Image2](https://github.com/user-attachments/assets/6025c522-b099-46b2-9e6d-3b63a15c0c05)
+
 
 2)  Sous le groupe « **Actions** », cliquez ensuite sur le bouton « **Lancer
     le traitement** »
 
-<img src="media/image3.png" style="width:2.66704in;height:1.75024in"
-alt="Une image contenant texte, capture d’écran, Police, nombre Description générée automatiquement" />
+![Image3](https://github.com/user-attachments/assets/42f3f16d-7187-4bd3-8663-4341bcca9f63)
 
 Au lancement du traitement sur un document, le complément ouvrira un
 journal de traitement et procédera à un prétraitement d’analyse du
@@ -182,8 +180,7 @@ règles suivantes :
 Une fois cette analyse terminée, le traitement ouvre la fenêtre d’action
 par mot :
 
-<img src="media/image4.png" style="width:6.3in;height:4.81042in"
-alt="Une image contenant texte, capture d’écran, logiciel, nombre Description générée automatiquement" />
+![Image4](https://github.com/user-attachments/assets/d5d3e447-4d0a-41e7-b732-e678af621925)
 
 Cette fenêtre permet de parcourir et de choisir s pour chaque mot et
 pour chaque occurrence de celui-ci.
